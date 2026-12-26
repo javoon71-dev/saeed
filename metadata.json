@@ -1,0 +1,6 @@
+{
+  "name": "Mainframe",
+  "description": "Mainframe — Adaptive Response Interface studio featuring interactive mouse-scrubbing hero video, Labs, Studio, Openings, Shop, and direct inquiry workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
